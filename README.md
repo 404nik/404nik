@@ -1,4 +1,8 @@
-## Nikhil Unavekar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/404nik/404nik/raw/main/assets/name-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/404nik/404nik/raw/main/assets/name-light.svg">
+  <img alt="Nikhil Unavekar" src="https://github.com/404nik/404nik/raw/main/assets/name-dark.svg" width="430">
+</picture>
 
 <a href="https://git.io/typing-svg"><img alt="Software Engineer, IIT Delhi CSE 2024, building scalable data systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E8A33D&vCenter=true&width=460&lines=Software+Engineer;IIT+Delhi+CSE+'24;Building+Scalable+Data+Systems" /></a>
 
