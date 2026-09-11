@@ -36,14 +36,3 @@ Currently at **Xhawk AI**. Previously **Simpl** and **Mindgate**.
     <td>Vertex AI · Anthropic Claude Agent SDK · OpenAI Codex SDK · LangChain · Modal</td>
   </tr>
 </table>
-
-### GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=404nik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A33D&icon_color=6E8BB0&text_color=8B949E">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=404nik&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=A96A11&icon_color=415D86&text_color=59636E" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=404nik&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A33D&text_color=8B949E">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=404nik&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=A96A11&text_color=59636E" alt="Most used languages">
-</picture>
