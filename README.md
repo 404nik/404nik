@@ -7,7 +7,7 @@
 <a href="https://git.io/typing-svg"><img alt="Software Engineer, IIT Delhi CSE 2024, building scalable data systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E8A33D&vCenter=true&width=460&lines=Software+Engineer;IIT+Delhi+CSE+'24;Building+Scalable+Data+Systems" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-u-9b4435222/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nikhil_unavekar/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nikhil.xddd/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nikhil.unavekar.07@gmail.com)
 
 A CSE grad from IIT Delhi. I enjoy learning new technologies and adapting to new
