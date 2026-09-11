@@ -6,13 +6,11 @@ Staff software engineer working on distributed systems. B.Tech CSE, IIT Delhi, 2
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nikhil_unavekar/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nikhil.unavekar.07@gmail.com)
 
-I build the plumbing that runs other people's code: multi-cloud control planes, agent
-sandboxes, and the data pipelines underneath them. Most of my work is about what happens
-between services rather than inside them.
+I build the infrastructure that runs other people's code, and the data pipelines
+underneath it. Most of my work is about what happens between services rather than
+inside them.
 
-Currently at **Xhawk AI**, dispatching sandboxed agent jobs across EKS, AKS and GKE through
-a stateless mTLS relay. Previously **Simpl** (event pipelines at 120M events a day) and
-**Mindgate** (UPI reconciliation at 10 crore transactions a day).
+Currently at **Xhawk AI**. Previously **Simpl** and **Mindgate**.
 
 ### Stack
 
