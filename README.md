@@ -18,12 +18,24 @@ Currently at **Xhawk AI**. Previously **Simpl** and **Mindgate**.
 
 ### Stack
 
-| | |
-| :-- | :-- |
-| **Languages & tools** | Python · Go · TypeScript · Java · C++ · Ruby · CUDA · Git · Terraform · Docker · GitHub Actions |
-| **Cloud & infra** | GCP (Cloud Run, GKE, Spanner, Pub/Sub, Secret Manager, Cloud Storage, Vertex AI, Workload Identity Federation) · AWS (EC2, S3, RDS, Redshift, EKS) · Azure AKS · Kubernetes · Vercel · mTLS/SPIFFE |
-| **Software & libraries** | Spark · Kafka · Flink · Airflow · Databricks · Spring Boot · Rails · FastAPI · gRPC · Next.js · React · Redis |
-| **AI & agents** | Vertex AI · Anthropic Claude Agent SDK · OpenAI Codex SDK · LangChain · Modal |
+<table>
+  <tr>
+    <td><b>Languages &amp; tools</b></td>
+    <td>Python · Go · TypeScript · Java · C++ · Ruby · CUDA · Git · Terraform · Docker · GitHub Actions</td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; infra</b></td>
+    <td>GCP (Cloud Run, GKE, Spanner, Pub/Sub, Secret Manager, Cloud Storage, Vertex AI, Workload Identity Federation) · AWS (EC2, S3, RDS, Redshift, EKS) · Azure AKS · Kubernetes · Vercel · mTLS/SPIFFE</td>
+  </tr>
+  <tr>
+    <td><b>Software &amp; libraries</b></td>
+    <td>Spark · Kafka · Flink · Airflow · Databricks · Spring Boot · Rails · FastAPI · gRPC · Next.js · React · Redis</td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; agents</b></td>
+    <td>Vertex AI · Anthropic Claude Agent SDK · OpenAI Codex SDK · LangChain · Modal</td>
+  </tr>
+</table>
 
 ### GitHub
 
