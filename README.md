@@ -2,15 +2,13 @@
 
 <a href="https://git.io/typing-svg"><img alt="Software Engineer, IIT Delhi CSE 2024, building scalable data systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E8A33D&vCenter=true&width=460&lines=Software+Engineer;IIT+Delhi+CSE+'24;Building+Scalable+Data+Systems" /></a>
 
-Staff software engineer working on distributed systems. B.Tech CSE, IIT Delhi, 2024.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-u-9b4435222/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nikhil_unavekar/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nikhil.unavekar.07@gmail.com)
 
-I build the infrastructure that runs other people's code, and the data pipelines
-underneath it. Most of my work is about what happens between services rather than
-inside them.
+A CSE grad from IIT Delhi. I enjoy learning new technologies and adapting to new
+challenges, and I am always motivated to improve and build efficient, reliable systems.
+In my free time, I love watching and playing cricket.
 
 Currently at **Xhawk AI**. Previously **Simpl** and **Mindgate**.
 
