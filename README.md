@@ -16,6 +16,8 @@ In my free time, I love watching and playing cricket.
 
 Currently at **Xhawk AI**. Previously **Simpl** and **Mindgate**.
 
+Contact: [nikhil.unavekar.07@gmail.com](mailto:nikhil.unavekar.07@gmail.com)
+
 ### Stack
 
 <table>
